@@ -1,0 +1,452 @@
+[
+  {
+    "story": "Nvidia CEO Jensen Huang faces US Senate hearing amid allegations of improper conduct and chip diversion to China",
+    "narration": "Jensen Huang, Nvidia's CEO, sat for a nearly 12-hour closed-door interview on Tuesday before a public hearing. During the testimony, Huang admitted he was aware that some Nvidia chips were diverted to China, contradicting his earlier denials. However, he plans to testify publicly that he never provided sensitive or confidential information to Alice Huang, a former Megaspeed executive suspected of being a Chinese intelligence asset. In his written testimony to the Senate Banking Committee, Huang stated he did not believe Megaspeed was diverting chips to China. He also admitted that his personal electronic devices containing sensitive Nvidia business information had at least once been left unmonitored in Alice Huang's presence. Additionally, Huang revealed that Vice-President JD Vance personally called Nvidia's board to support his reinstatement as CEO after he had resigned. Huang's hearing before the Senate Banking Committee is scheduled to begin at 10 a.m. Eastern Time on Thursday and will be streamed live on the committee’s webpage.",
+    "claims": [
+      {
+        "fact": "Huang sat for a nearly 12-hour closed-door interview on Tuesday, December 1, 2026, before the public hearing.",
+        "source_index": 4,
+        "excerpt": "Huang, who sat for a nearly 12-hour interview on Tuesday"
+      },
+      {
+        "fact": "Huang admitted in closed-door testimony that he was aware that some Nvidia chips were diverted to China, contradicting his previous denials.",
+        "source_index": 4,
+        "excerpt": "\"Mr Huang stated that he was aware that chips were diverted to China,\" Meeks said. \"He had consistently previously said there were no diversions.\""
+      },
+      {
+        "fact": "Huang plans to testify publicly that he never provided sensitive or confidential information to Alice Huang, the former Megaspeed executive suspected of being a Chinese intelligence asset.",
+        "source_index": 18,
+        "excerpt": "Nvidia CEO Jensen Huang plans to tell senators Thursday that he “never provided sensitive or confidential information” to Alice Huang"
+      },
+      {
+        "fact": "Huang stated in his written testimony to the Senate Banking Committee that he did not believe Megaspeed was diverting chips to China.",
+        "source_index": 7,
+        "excerpt": "In written testimony to the U.S. Senate Banking Committee, ahead of his public hearing Thursday, Jensen Huang said he \"did not believe Megaspeed was diverting chips to China.\""
+      },
+      {
+        "fact": "Huang admitted that his personal electronic devices containing sensitive Nvidia business information had at least once been left unmonitored in Alice Huang's presence.",
+        "source_index": 4,
+        "excerpt": "he also said that his personal computer devices had at least once been left \"unmonitored\" in her presence. Those devices included his computer and a smartphone, the executive said, which \"held sensitive non-public Nvidia business information\""
+      },
+      {
+        "fact": "Huang's hearing before the Senate Banking Committee will begin at 10 a.m. ET on Thursday, December 3, 2026, and be streamed live on the committee’s webpage.",
+        "source_index": 18,
+        "excerpt": "Huang’s hearing before the Senate Banking Committee will begin 10 a.m. ET on Thursday and be streamed live on the committee’s webpage."
+      },
+      {
+        "fact": "Huang admitted that Vice-President JD Vance personally called Nvidia's board to support his reinstatement as CEO after he had resigned.",
+        "source_index": 4,
+        "excerpt": "Huang admitted on Tuesday that Vice-President JD Vance personally called members of Nvidia's board of directors to support his reinstatement as chief executive"
+      }
+    ],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+      "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+    ]
+  },
+  {
+    "story": "Nepal updates death toll from August flash flood to 5,366 including 3,915 declared dead after missing",
+    "narration": "The death toll from the flash flood in Nepal on August 26 has risen to 5,366 after authorities declared 3,915 missing people dead. Among those declared dead are 3,292 Nepali nationals and 623 foreign nationals from 19 different countries. The disaster was caused by the collapse of a glacier and a mountain slope, which created a massive wave of ice, mud, and rocks. This event has been described as a 'Himalayan tsunami' and is largely attributed to global warming, which has caused glacier melt and destabilisation of the Himalayas. Prior to this update, the official death toll stood at 1,451 with 5,500 missing. Nepal amended its law in October to shorten the waiting period for declaring a missing person dead from 12 years to 45 days, allowing for this recent declaration.",
+    "claims": [
+      {
+        "fact": "The death toll from the August 26 flash flood in Nepal has risen to 5,366 after authorities declared 3,915 missing people dead.",
+        "source_index": 24,
+        "excerpt": "Le bilan provisoire de l'inondation catastrophique du 26 août au Népal, à la frontière avec la Chine, a fait jeudi 3 décembre un bond à 5 366 morts côté népalais, après la décision des autorités de déclarer mortes 3 915 personnes encore portées disparues."
+      },
+      {
+        "fact": "Among the 3,915 declared dead, 623 are foreign nationals from 19 different countries.",
+        "source_index": 24,
+        "excerpt": "Parmi les personnes portées manquantes désormais classées dans la catégorie des morts figurent 623 ressortissants étrangers issus de 19 pays différents, a précisé le chef de l'autorité en charge des situations d'urgence, Dharam Raj Uprety."
+      },
+      {
+        "fact": "Nepal amended the law in October to shorten the waiting period for declaring a missing person dead from 12 years to 45 days.",
+        "source_index": 25,
+        "excerpt": "Nepal amended the law in October, shortening the waiting period for declaring a missing person dead to 45 days, the Japanese news agency Kyodo reported."
+      },
+      {
+        "fact": "The flash flood was caused by the collapse of a glacier and a mountain slope on August 26, creating a massive wave of ice, mud, and rocks.",
+        "source_index": 24,
+        "excerpt": "Le 26 août, l'effondrement d'un glacier et d'un pan entier d'un sommet népalais a causé une immense vague de glace, de boue et de roches qui a submergé plusieurs vallées, emportant tout sur son passage."
+      },
+      {
+        "fact": "The disaster has been described as a 'Himalayan tsunami' and attributed largely to global warming causing glacier melt and destabilization of the Himalayas.",
+        "source_index": 24,
+        "excerpt": "L'intensité exceptionnelle de la catastrophe, qualifiée de \"tsunami himalayen\", a été largement attribuée au réchauffement mondial des températures, qui fait fondre les glaciers et fragilise la structure de toute la chaîne de l'Himalaya."
+      },
+      {
+        "fact": "The previous official death toll in Nepal was 1,451 with 5,500 missing before the recent update.",
+        "source_index": 24,
+        "excerpt": "Le précédent bilan officiel côté népalais faisait état de 1 451 morts et 5 500 disparus."
+      },
+      {
+        "fact": "Among the declared dead are 3,292 Nepali nationals and 623 foreigners.",
+        "source_index": 25,
+        "excerpt": "Those declared dead included 3,292 Nepali nationals and 623 foreigners."
+      }
+    ],
+    "source_urls": [
+      "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/crues-meurtrieres-au-nepal-et-au-tibet/le-bilan-officiel-de-l-inondation-catastrophique-du-26-aout-au-nepal-passe-a-5-366-morts-apres-la-decision-de-declarer-mortes-3-915-personnes-portees-disparues_8312052.html#xtor=RSS-3-[lestitres]",
+      "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-xml-mrss"
+    ]
+  },
+  {
+    "story": "Saudi Arabia hit by debris from intercepted Houthi missile, four injured in Riyadh",
+    "narration": "Four people were injured by debris from an intercepted Houthi missile in Riyadh, Saudi Arabia. The injured included two Saudi nationals and two Egyptians, with injuries ranging from minor to moderate. The missile was a cruise missile launched by the Houthi movement and was intercepted and destroyed by the Saudi-led coalition. The debris from the missile struck an office building in Riyadh. This incident occurred on Thursday, December 3, 2026.",
+    "claims": [
+      {
+        "fact": "Four people were injured by debris from an intercepted Houthi missile in Riyadh, Saudi Arabia.",
+        "source_index": 35,
+        "excerpt": "Yemen’s Houthis have fired a cruise missile at Saudi Arabia’s capital, Riyadh, with debris from the interception falling on an office tower and wounding at least four people, according to Saudi authorities."
+      },
+      {
+        "fact": "The injured included two Saudi nationals and two Egyptians.",
+        "source_index": 35,
+        "excerpt": "Saudi Arabia’s Civil Defence agency said on Thursday that two Saudi nationals and two Egyptians were wounded by the debris."
+      },
+      {
+        "fact": "The injuries ranged from minor to moderate.",
+        "source_index": 35,
+        "excerpt": "Their injuries “ranged from minor to moderate”, it said in a post on X."
+      },
+      {
+        "fact": "The Saudi-led coalition intercepted and destroyed the Houthi cruise missile.",
+        "source_index": 35,
+        "excerpt": "Turki al-Maliki, a spokesperson for the Saudi-led coalition fighting the Houthis, said that Saudi forces had intercepted and destroyed a cruise missile launched by the Houthis."
+      },
+      {
+        "fact": "The incident occurred on Thursday, December 3, 2026.",
+        "source_index": 22,
+        "excerpt": "Le squadre di emergenza sono intervenute giovedì dopo che i resti del missile hanno colpito un edificio, ha riferito l'agenzia per la protezione civile."
+      },
+      {
+        "fact": "The debris hit an office building in Riyadh.",
+        "source_index": 22,
+        "excerpt": "I detriti hanno colpito un edificio adibito a uffici, secondo quanto ha fatto sapere l'agenzia per la protezione civile del Paese."
+      }
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss",
+      "https://www.ansa.it/sito/notizie/topnews/2026/12/03/edificio-per-uffici-colpito-dai-detriti-di-un-missile-houthi-lanciato-su-riad_475eaae6-1024-4c12-b8b6-467f9f8ef46a.html"
+    ]
+  },
+  {
+    "story": "US lawmakers prepare vote to ban Chinese automakers from US market amid rising tensions",
+    "narration": "U.S. lawmakers are nearing a decision to exclude Chinese automakers from the American market. The House of Representatives is set to vote next week on a bill that would bar Chinese vehicles from the world's second-largest auto market. A bipartisan, bicameral agreement aims to prevent Chinese vehicles and automotive technology from entering the U.S. market. If approved, the legislation would prohibit the import, manufacture, and sale of vehicles linked to China, as well as ban Chinese-developed connected-vehicle technologies on American roads. Currently, Chinese electric vehicles face tariffs exceeding 100% in the U.S. The Alliance for Automotive Innovation has urged Congress to enact a permanent ban on Chinese cars before the January adjournment. Chinese automakers are expanding globally, using subsidies and other tactics to undercut competitors and gain market share.",
+    "claims": [
+      {
+        "fact": "U.S. lawmakers are closing in on a decision to shut Chinese automakers out of the American market.",
+        "source_index": 23,
+        "excerpt": "U.S. lawmakers are closing in on a decision to shut Chinese automakers out of the American market, opening another front against Beijing that could see tensions escalate between the world's top two economies."
+      },
+      {
+        "fact": "The House of Representatives is scheduled to vote next week on a bill that seeks to bar Chinese vehicles from the world's second-largest auto market.",
+        "source_index": 23,
+        "excerpt": "The House of Representatives is scheduled to vote next week on a bill that seeks to bar Chinese vehicles from the world's second-largest auto market."
+      },
+      {
+        "fact": "A bipartisan, bicameral agreement was announced to block Chinese vehicles and automotive technology from flooding the U.S. market.",
+        "source_index": 23,
+        "excerpt": "A group of lawmakers, led by U.S. Reps. Debbie Dingell, D-Mich., and John Moolenaar, R-Mich., who chairs the House Select Committee on the Chinese Communist Party, and U.S. Sens. Bernie Moreno, R-Ohio, and Elissa Slotkin, D-Mich., announced a bipartisan, bicameral agreement Wednesday to block Chinese vehicles and automotive technology from \"flooding\" the U.S. market."
+      },
+      {
+        "fact": "If passed, the bill would prohibit the import, manufacture and sale of vehicles linked to China, and bar Chinese-developed connected-vehicle technologies on American roads.",
+        "source_index": 23,
+        "excerpt": "If passed, the bill would prohibit the import, manufacture and sale of vehicles linked to China, and bar Chinese-developed connected-vehicle technologies, such as software and data systems, on American roads, according to the statement."
+      },
+      {
+        "fact": "Chinese EVs face tariffs of more than 100% in the U.S.",
+        "source_index": 23,
+        "excerpt": "Chinese EVs also face tariffs of more than 100%."
+      },
+      {
+        "fact": "The Alliance for Automotive Innovation urged congressional leaders in September to permanently ban Chinese cars before Congress adjourns in January.",
+        "source_index": 23,
+        "excerpt": "The Alliance for Automotive Innovation, which represents automakers that produce most vehicles sold in the U.S., urged congressional leaders in September to permanently ban Chinese cars before Congress adjourns in January."
+      },
+      {
+        "fact": "Chinese automakers are aggressively expanding into markets around the world using subsidies and other tactics to undercut competitors and capture market share.",
+        "source_index": 23,
+        "excerpt": "Chinese automakers are \"aggressively expanding into markets around the world,\" using subsidies and other tactics to undercut competitors, capture market share and \"put manufacturers out of business,\" Dingell said in a statement."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+    ]
+  },
+  {
+    "story": "French presidential election: Marine Tondelier poised to withdraw in favor of Jean-Luc Mélenchon if alliance approved",
+    "narration": "Marine Tondelier has proposed an agreement with La France insoumise, offering her party's support for Jean-Luc Mélenchon and the allocation of 95 constituencies for the 2027 legislative elections. The agreement, concluded on Monday, November 30, 2026, will be subject to approval by the Ecologists' members between December 10 and 13. If approved, Marine Tondelier will withdraw her candidacy in favour of Jean-Luc Mélenchon. Marine Tondelier, who was designated candidate of her party in December 2025 through a primary, has criticised the Socialist Party's candidate Raphaël Glucksmann and has broken with the Socialist Party in favour of Mélenchon.",
+    "claims": [
+      {
+        "fact": "Marine Tondelier has proposed an agreement with La France insoumise (LFI) that includes her party's support for Jean-Luc Mélenchon and the allocation of 95 constituencies for the 2027 legislative elections.",
+        "source_index": 0,
+        "excerpt": "Le périmètre de ces négociations comprend le soutien de son parti à Jean-Luc Mélenchon dans sa quatrième tentative présidentielle, mais aussi l'octroi de 95 circonscriptions dans le cadre d'un accord législatif pour 2027."
+      },
+      {
+        "fact": "If the agreement is approved by the Ecologists' members between December 10 and 13, Marine Tondelier will withdraw her candidacy in favor of Jean-Luc Mélenchon.",
+        "source_index": 0,
+        "excerpt": "Si l'accord doit encore être validé par les militants des Ecologistes du 10 au 13 décembre lors d'une consultation, l'issue fait peu de doute : Marine Tondelier retirera sa candidature au profit de son rival à la gauche de la gauche."
+      },
+      {
+        "fact": "The agreement between the Ecologists and LFI was concluded on Monday, November 30, 2026.",
+        "source_index": 0,
+        "excerpt": "Marine Tondelier a opté pour la première, avec un projet d'accord entre Les Ecologistes et La France insoumise, conclu lundi 30 novembre."
+      },
+      {
+        "fact": "Marine Tondelier criticized the Socialist Party's candidate Raphaël Glucksmann and has broken with the PS in favor of Mélenchon.",
+        "source_index": 0,
+        "excerpt": "Une rupture nette avec Raphaël Glucksmann et le Parti socialiste, alors que des négociations avaient été entamées avec les représentants du parti à la rose."
+      },
+      {
+        "fact": "Marine Tondelier was designated candidate of her party in December 2025 through a primary.",
+        "source_index": 0,
+        "excerpt": "Marine Tondelier, désignée en décembre 2025 candidate de son parti dans le cadre d'une primaire défendue avec vigueur."
+      }
+    ],
+    "source_urls": [
+      "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-[lestitres]"
+    ]
+  },
+  {
+    "story": "US Congress passes Epstein Files Transparency Act II, bill sent to President Trump",
+    "narration": "The Senate has unanimously approved the Epstein Files Transparency Act II, following an overwhelming 419-4 vote in the House of Representatives. The bill, introduced by Representative Thomas Massie, aims to allow state attorneys general and victims of Jeffrey Epstein to sue the Department of Justice for withholding or mishandling documents related to the convicted sex offender. It also provides survivors access to unredacted files concerning themselves or their families and mandates the DOJ to supply unredacted records to state and local prosecutors for investigations. The legislation now awaits President Donald Trump's decision, with the White House not confirming whether he will sign it. However, they noted that the president previously signed Epstein-related legislation and that the Justice Department has released millions of files to Congress.",
+    "claims": [
+      {
+        "fact": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote.",
+        "source_index": 49,
+        "excerpt": "The Senate approved the Epstein Files Transparency Act II by unanimous consent, with no recorded vote, a day after it cleared the House of Representatives by an overwhelming 419-4 vote."
+      },
+      {
+        "fact": "The bill now goes to Trump, who has not said whether he will sign it.",
+        "source_index": 49,
+        "excerpt": "It now goes to Trump, who has not said whether he will sign it."
+      },
+      {
+        "fact": "The Senate passed a bill by voice vote Wednesday to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the release of records related to the disgraced financier.",
+        "source_index": 49,
+        "excerpt": "The Senate passed a bill by voice vote Wednesday to allow state attorneys general and victims of Jeffrey Epstein to sue the government for the release of records related to the disgraced financier."
+      },
+      {
+        "fact": "The bill, which was approved by the House on Tuesday, now goes to President Donald Trump.",
+        "source_index": 49,
+        "excerpt": "The bill, which was approved by the House on Tuesday, now goes to President Donald Trump."
+      },
+      {
+        "fact": "The White House did not directly answer when asked whether the president intends to sign the bill, but noted that he had signed earlier Epstein legislation and the Justice Department had released millions of files to Congress.",
+        "source_index": 49,
+        "excerpt": "The White House did not directly answer when asked whether the president intends to sign the bill, but noted that he had signed earlier Epstein legislation and the Justice Department had released millions of files to Congress."
+      },
+      {
+        "fact": "The Epstein Files Transparency Act II overwhelmingly passed in the House on Tuesday after being introduced by Rep. Thomas Massie, R-Ky.",
+        "source_index": 89,
+        "excerpt": "The Epstein Files Transparency Act II overwhelmingly passed in the House on Tuesday after being introduced by Rep. Thomas Massie, R-Ky."
+      },
+      {
+        "fact": "The Senate passed the bill unanimously on Wednesday, a day after the House voted 419-4 in its favor.",
+        "source_index": 89,
+        "excerpt": "The Senate passed the bill unanimously on Wednesday, a day after the House voted 419-4 in its favor."
+      },
+      {
+        "fact": "The bill would create a pathway for survivors and state attorneys to sue the Department of Justice for allegedly withholding or mishandling documents regarding the convicted sex offender.",
+        "source_index": 89,
+        "excerpt": "The bill would create a pathway for survivors and state attorneys to sue the Department of Justice for allegedly withholding or mishandling documents regarding the convicted sex offender."
+      },
+      {
+        "fact": "It would also allow survivors access to unredacted files containing information related to them or their family and would require the DOJ to give state and local prosecutors unredacted records for investigations.",
+        "source_index": 89,
+        "excerpt": "It would also allow survivors access to unredacted files containing information related to them or their family and would require the DOJ to give state and local prosecutors unredacted records for investigations."
+      }
+    ],
+    "source_urls": [
+      "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+      "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    ]
+  },
+  {
+    "story": "European AI boom could produce annual pollution equivalent to Belgium's emissions by 2035",
+    "narration": "Europe's planned expansion of datacentres to support artificial intelligence could significantly increase carbon emissions, potentially matching the annual pollution output of Belgium. Currently, datacentres in Europe emit around 17 million tonnes of planet-heating gases each year. However, with nearly 800 new chip-filled facilities proposed, emissions could rise to approximately 130 million tonnes by 2035. This increase is linked to a projected surge in electricity use from 77 terawatt-hours today to as much as 733 terawatt-hours, exceeding Germany's total electricity consumption last year. In some countries, including the UK and Finland, planned datacentres may consume more electricity than all domestic renewable sources combined. The European Commission plans to triple datacentre capacity within five to seven years to compete with the US and China in AI development, according to an analysis of 2,900 sites across 32 countries.",
+    "claims": [
+      {
+        "fact": "Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium.",
+        "source_index": 12,
+        "excerpt": "Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found."
+      },
+      {
+        "fact": "Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year by 2035.",
+        "source_index": 12,
+        "excerpt": "Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of pollution each year by 2035."
+      },
+      {
+        "fact": "Europe’s existing datacentres emit an estimated 17m tonnes of planet-heating gas each year, but annual emissions could jump to about 130m tonnes if the hundreds of planned projects are built at full capacity.",
+        "source_index": 12,
+        "excerpt": "Europe’s existing datacentres emit an estimated 17m tonnes of planet-heating gas each year, the analysis found. But annual emissions could jump to about 130m tonnes if the hundreds of planned projects are built at full capacity."
+      },
+      {
+        "fact": "The investigation found that electricity used each year by Europe’s datacentres could rise from an estimated 77 terawatt-hours today to as much as 733tWh if all planned projects are fully built out – more than all the electricity used by Germany last year.",
+        "source_index": 12,
+        "excerpt": "The investigation found that electricity used each year by Europe’s datacentres could rise from an estimated 77 terawatt-hours today to as much as 733tWh if all planned projects are fully built out – more than all the electricity used by Germany last year."
+      },
+      {
+        "fact": "In nine European countries, planned datacentres could use more than a third of the electricity generated by all domestic renewable energy sources; in the UK, they could use more electricity than the country’s renewables generate, and in Finland they could use more than twice as much.",
+        "source_index": 12,
+        "excerpt": "The investigation found that in nine European countries, planned datacentres could use more than a third of the electricity generated by all domestic renewable energy sources. In the UK, they could use more electricity than the country’s renewables generate, and in Finland they could use more than twice as much."
+      },
+      {
+        "fact": "Two Google projects in the Netherlands and its Saint-Ghislain site in Belgium were found to have the highest estimated emissions among all operational sites analysed, with Eemshaven’s estimated annual emissions footprint the same as that of close to 100,000 average EU residents.",
+        "source_index": 12,
+        "excerpt": "Two Google projects in the Netherlands – Eemshaven and Middenmeer – and its Saint-Ghislain site in Belgium were found to have the highest estimated emissions among all operational sites analysed, the result of estimated annual electricity consumption of more than 1tWh each. Eemshaven’s estimated annual emissions footprint was found to be the same as that of close to 100,000 average EU residents."
+      },
+      {
+        "fact": "The analysis examined about 2,900 active and planned datacentres across 32 countries.",
+        "source_index": 12,
+        "excerpt": "The analysis by Investigate Europe, an independent journalism cooperative that led the research in collaboration with the Guardian and European media partners, examined about 2,900 active and planned datacentres across 32 countries."
+      },
+      {
+        "fact": "The European Commission aims to triple datacentre capacity within five to seven years amid fears the US and China will dominate an AI-powered future.",
+        "source_index": 12,
+        "excerpt": "The European Commission, which has described datacentres as “essential to Europe’s digital future”, aims to triple capacity within five to seven years amid fears the US and China will dominate an AI-powered future."
+      }
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution"
+    ]
+  },
+  {
+    "story": "South Korea Supreme Court confirms 5-year prison sentence for former First Lady Kim",
+    "narration": "The South Korean Supreme Court has upheld a five-year prison sentence for Kim Keon Hee, the former First Lady and wife of ex-president Yoon Suk Yeol. Kim was convicted of receiving luxury gifts in exchange for appointments and favours. Among the contested gifts were a gold turtle ornament, a Vacheron Constantin watch, a Dior bag, and a painting by artist Lee Ufan. She was accused of accepting jewellery worth over 100 million won, approximately 75,500 dollars, in return for a government position for the son-in-law of a construction company executive. Initially sentenced to seven years, her term was reduced to five years on appeal. The Supreme Court rejected appeals from both the defence and the special prosecution, confirming the appellate sentence. Kim also faces a four-year sentence for involvement in stock price manipulation and receiving gifts from the Unification Church. These proceedings followed her husband's removal after his failed attempt to impose martial law in December 2024.",
+    "claims": [
+      {
+        "fact": "The South Korean Supreme Court confirmed a five-year prison sentence for Kim Keon Hee, former First Lady and wife of ex-president Yoon Suk Yeol.",
+        "source_index": 38,
+        "excerpt": "La Corte Suprema sudcoreana ha confermato la condanna a cinque anni di reclusione per Kim Keon Hee, moglie dell'ex presidente Yoon Suk Yeol"
+      },
+      {
+        "fact": "Kim Keon Hee was convicted for receiving luxury gifts in exchange for appointments and favors.",
+        "source_index": 38,
+        "excerpt": "nel procedimento per aver ricevuto regali di lusso in cambio di nomine e favori"
+      },
+      {
+        "fact": "Kim was accused of accepting gifts including jewelry worth over 100 million won (about 75,500 dollars) in exchange for a government position for the son-in-law of a construction company executive.",
+        "source_index": 38,
+        "excerpt": "Kim era accusata di aver accettato diversi doni da imprenditori e funzionari, tra cui gioielli per un valore superiore a 100 milioni di won (circa 75.500 dollari), in cambio di un incarico governativo per il genero di un dirigente di una società di costruzioni"
+      },
+      {
+        "fact": "Contested gifts included a gold turtle ornament, a Vacheron Constantin watch, a Dior bag, and a painting by artist Lee Ufan.",
+        "source_index": 38,
+        "excerpt": "Tra i regali contestati figuravano anche un ornamento a forma di tartaruga d'oro, un orologio Vacheron Constantin, una borsa Dior e un dipinto dell'artista Lee Ufan"
+      },
+      {
+        "fact": "Kim was initially sentenced to seven years in the first trial, but the sentence was reduced to five years on appeal.",
+        "source_index": 38,
+        "excerpt": "In primo grado Kim era stata condannata a sette anni, ma in appello la pena era stata ridotta a cinque"
+      },
+      {
+        "fact": "The Supreme Court rejected appeals from both the defense and the special prosecution, confirming the appellate sentence.",
+        "source_index": 38,
+        "excerpt": "I giudici hanno respinto i ricorsi presentati sia dalla difesa sia dalla procura speciale, confermando la sentenza d'appello"
+      },
+      {
+        "fact": "Kim was also confirmed to have a four-year sentence for involvement in stock price manipulation and receiving gifts from the Unification Church.",
+        "source_index": 38,
+        "excerpt": "La decisione arriva due settimane dopo la conferma di un'altra condanna a quattro anni per il suo coinvolgimento in un caso di manipolazione dei prezzi azionari e per aver ricevuto doni dalla Chiesa dell'Unificazione"
+      },
+      {
+        "fact": "Kim faced multiple judicial proceedings after her husband's removal following his failed attempt to impose martial law in December 2024.",
+        "source_index": 38,
+        "excerpt": "Kim è stata sottoposta a diversi procedimenti giudiziari dopo la destituzione del marito, seguita al fallito tentativo di imporre la legge marziale nel dicembre 2024"
+      }
+    ],
+    "source_urls": [
+      "https://www.ansa.it/sito/notizie/topnews/2026/12/03/corte-suprema-sudcoreana-conferma-cinque-anni-di-carcere-per-ex-first-lady_44af1759-f6b1-496a-983b-bb6cfca80c51.html"
+    ]
+  },
+  {
+    "story": "Victorian Premier Jess Wilson announces new cabinet including former opposition leader John Pesutto",
+    "narration": "Victorian Premier Jess Wilson has announced her cabinet following the Coalition's historic victory at the Victorian election. The Coalition secured a record 71 seats in the lower house with 80% of the vote counted. John Pesutto, the former Liberal leader, will be nominated as speaker of the Legislative Assembly. Former opposition leader Brad Battin will add emergency services to his police portfolio. Matthew Guy will retain transport, ports and freight, while also taking on local government. Wilson's cabinet is set to be officially sworn in on Friday morning.",
+    "claims": [
+      {
+        "fact": "Victorian premier Jess Wilson announced her cabinet after the Coalition’s historic victory at the Victorian election.",
+        "source_index": 44,
+        "excerpt": "The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at the Victorian election, rewarding loyal MPs and elevating three former Liberal leaders."
+      },
+      {
+        "fact": "The Coalition secured a record 71 seats in the lower house with 80% of the vote counted.",
+        "source_index": 44,
+        "excerpt": "securing a record 71 seats in the lower house with 80% of the vote counted."
+      },
+      {
+        "fact": "John Pesutto, the former Liberal leader, will be nominated to serve as speaker of the Legislative Assembly.",
+        "source_index": 44,
+        "excerpt": "Wilson said Pesutto would be nominated to serve as speaker of the Legislative Assembly, saying he would bring a “gravitas” to the role."
+      },
+      {
+        "fact": "Former opposition leader Brad Battin will add emergency services to his previously held police portfolio.",
+        "source_index": 44,
+        "excerpt": "Former opposition leader Brad Battin will add emergency services to his previously held police portfolio, leading the Coalition government’s election promise to recruit an additional 3,000 police officers."
+      },
+      {
+        "fact": "Matthew Guy will retain the transport, ports and freight portfolios and add local government to his ministry roles.",
+        "source_index": 44,
+        "excerpt": "Matthew Guy, who led the Victorian Liberals at the 2018 and 2022 elections, will retain the transport, ports and freight portfolios and add local government to his ministry roles."
+      },
+      {
+        "fact": "Wilson’s cabinet will be officially sworn in on Friday morning.",
+        "source_index": 44,
+        "excerpt": "Wilson’s cabinet will be officially sworn in on Friday morning."
+      }
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb"
+    ]
+  },
+  {
+    "story": "Scientists warn world crossed 2°C temperature rise in November years ahead of schedule",
+    "narration": "Global temperatures surpassed 2 degrees Celsius above pre-industrial levels for the first time on record in November 2026, with the average reaching 2.05 degrees above the 1850-1900 baseline. November 28 marked the warmest day, at 2.3 degrees above pre-industrial levels. The period from November 19 to 30 recorded the highest daily temperature anomalies since 1940, according to Copernicus data. Climate scientist Kim Cobb noted these levels were not expected for another five years. Scientists attribute the exceptional warmth to human-driven climate change and an intense El Niño, with Berkeley Earth's Zeke Hausfather linking it to warming acceleration and a super El Niño.",
+    "claims": [
+      {
+        "fact": "Global temperatures exceeded 2 degrees Celsius above pre-industrial levels for the first time on record in November 2026.",
+        "source_index": 73,
+        "excerpt": "Scientists have sounded the alarm bells as global temperatures exceeded 2 degrees Celsius above pre-industrial levels for the first time on record in November 2026, data from Europe's Copernicus climate monitoring service showed on Wednesday."
+      },
+      {
+        "fact": "The global average temperature was 2.05 degrees Celsius above the 1850-1900 average in November 2026.",
+        "source_index": 73,
+        "excerpt": "The global average temperature was 2.05 degrees Celsius (3.69 degrees Fahrenheit) above the 1850-1900 average, surpassing the previous monthly record of 1.78 degrees Celsius set in December 2023."
+      },
+      {
+        "fact": "November 28, 2026 was the warmest day relative to pre-industrial levels, at 2.3 degrees Celsius above the benchmark.",
+        "source_index": 73,
+        "excerpt": "November 28 was the warmest day relative to pre-industrial levels, at 2.3 degrees Celsius above the benchmark."
+      },
+      {
+        "fact": "The 12 days from November 19 to 30, 2026 saw the highest daily temperature anomalies in Copernicus' dataset dating back to 1940.",
+        "source_index": 73,
+        "excerpt": "The 12 days from November 19 to 30 saw the highest daily temperature anomalies in Copernicus' dataset, dating back to 1940."
+      },
+      {
+        "fact": "Climate scientist Kim Cobb said these warming levels were not expected for another five or more years.",
+        "source_index": 73,
+        "excerpt": "\"These are warming levels that I wasn't expecting to see for another five or more years,\" Cobb said, warning that 2027 will likely bring an increasingly familiar spate of \"climate-fueled extremes.\""
+      },
+      {
+        "fact": "Scientists attributed the exceptional temperatures to human-driven climate change and an unusually intense El Niño.",
+        "source_index": 73,
+        "excerpt": "Scientists attributed the exceptional temperatures to human-driven climate change and an unusually intense El Niño, a natural climate phenomenon that warms the Pacific Ocean and influences weather patterns worldwide."
+      },
+      {
+        "fact": "The reading exceeded the upper threshold of the 2015 Paris Agreement, which aims to limit long-term global warming to 1.5 degrees Celsius and keep it well below 2 degrees.",
+        "source_index": 73,
+        "excerpt": "The reading exceeded the upper threshold of the 2015 Paris Agreement, which aims to limit long-term global warming to 1.5 degrees Celsius and keep it well below 2 degrees."
+      },
+      {
+        "fact": "Berkeley Earth climate scientist Zeke Hausfather linked the high global temperatures to warming acceleration and a super El Niño.",
+        "source_index": 73,
+        "excerpt": "\"Given the acceleration of warming we've seen and given this super El Niño, that's why we're seeing such crazy high global temperatures right now,\" said Berkeley Earth climate scientist Zeke Hausfather."
+      }
+    ],
+    "source_urls": [
+      "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-xml-mrss"
+    ]
+  }
+]

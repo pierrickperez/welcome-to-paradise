@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-03",
+  "published": "2026-12-03T06:43:07.813306+01:00",
+  "title": "Global Morning Briefing — 03 December 2026",
+  "summary": "The day's international, European, business and technology news in 10 verified stories.",
+  "audio_url": "https://pierrickperez.github.io/welcome-to-paradise/episodes/2026-12-03.mp3",
+  "audio_bytes": 6318211,
+  "transcript_url": "https://pierrickperez.github.io/welcome-to-paradise/transcripts/2026-12-03.txt",
+  "sources": [
+    {
+      "source": "BBC Business",
+      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NBC News",
+      "title": "Jensen Huang to testify he ‘never provided sensitive or confidential’ info to Alice Huang",
+      "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532"
+    },
+    {
+      "source": "CNBC",
+      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
+    },
+    {
+      "source": "Franceinfo",
+      "title": "Le bilan de l'inondation catastrophique du 26 août au Népal passe à 5 366 morts, après la décision de déclarer mortes 3 915 personnes portées disparues",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/crues-meurtrieres-au-nepal-et-au-tibet/le-bilan-officiel-de-l-inondation-catastrophique-du-26-aout-au-nepal-passe-a-5-366-morts-apres-la-decision-de-declarer-mortes-3-915-personnes-portees-disparues_8312052.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+      "source": "Deutsche Welle",
+      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
+      "url": "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-xml-mrss"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
+    },
+    {
+      "source": "ANSA",
+      "title": "Edificio per uffici colpito dai detriti di un missile Houthi lanciato su Riad (2)",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/edificio-per-uffici-colpito-dai-detriti-di-un-missile-houthi-lanciato-su-riad_475eaae6-1024-4c12-b8b6-467f9f8ef46a.html"
+    },
+    {
+      "source": "CNBC",
+      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+    },
+    {
+      "source": "Franceinfo",
+      "title": "\"Il y a une forme de pragmatisme\" : comment Marine Tondelier s'est résolue à rallier LFI malgré son passif avec Jean-Luc Mélenchon",
+      "url": "https://www.franceinfo.fr/elections/il-y-a-une-forme-de-pragmatisme-comment-marine-tondelier-s-est-resolue-a-rallier-lfi-malgre-son-passif-avec-jean-luc-melenchon_8311224.html#xtor=RSS-3-[lestitres]"
+    },
+    {
+      "source": "Euronews",
+      "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+      "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+    },
+    {
+      "source": "NPR US",
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+      "source": "Guardian World",
+      "title": "AI boom in Europe could create as much annual pollution as Belgium",
+      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution"
+    },
+    {
+      "source": "ANSA",
+      "title": "Corte suprema sudcoreana conferma cinque anni di carcere per ex first lady Kim",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/corte-suprema-sudcoreana-conferma-cinque-anni-di-carcere-per-ex-first-lady_44af1759-f6b1-496a-983b-bb6cfca80c51.html"
+    },
+    {
+      "source": "Guardian World",
+      "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb"
+    },
+    {
+      "source": "Deutsche Welle",
+      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+      "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-xml-mrss"
+    }
+  ]
+}
