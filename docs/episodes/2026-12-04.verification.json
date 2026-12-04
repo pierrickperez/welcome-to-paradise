@@ -1,0 +1,570 @@
+[
+  {
+    "story": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "narration": "A Hong Kong jury has found Abby Choi's ex-husband Alex Kwong, his father Kwong Kau, and brother Anthony Kwong guilty of her murder. The three men were accused of killing the socialite and influencer in February 2023. The prosecution said Alex Kwong killed Choi with a hammer inside a car while his brother was driving them to pick up their daughter from school. The jury unanimously convicted Kwong Kau and Anthony Kwong, while one juror dissented on Alex Kwong's verdict. All three men had earlier pleaded not guilty to murder but admitted to charges of preventing the lawful burial of a body. Hong Kong High Court Judge Brian Keith sentenced them to life imprisonment. The case shocked Hong Kong due to Choi's prominence and the brutal circumstances surrounding her death. The eight-member jury concluded the men had planned the killing and mutilation of Abby Choi in February 2023.",
+    "claims": [
+      {
+        "fact": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder.",
+        "source_index": 44,
+        "excerpt": "A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city."
+      },
+      {
+        "fact": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
+        "source_index": 44,
+        "excerpt": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023."
+      },
+      {
+        "fact": "Hong Kong high court judge Brian Keith sentenced them to life in prison.",
+        "source_index": 44,
+        "excerpt": "Hong Kong high court judge Brian Keith sentenced them to life in prison."
+      },
+      {
+        "fact": "The prosecution accused Alex Kwong of killing Choi with a hammer in a car while his brother was driving the pair to pick up their daughter from school.",
+        "source_index": 44,
+        "excerpt": "The prosecution accused Alex Kwong of killing Choi with a hammer in a car while his brother was driving the pair to pick up their daughter from school."
+      },
+      {
+        "fact": "The jury unanimously found Kwong Kau and Anthony Kwong guilty of Choi's murder. Alex Kwong, Choi's ex-husband, was also found guilty, although one jury member had disagreed with the conviction.",
+        "source_index": 67,
+        "excerpt": "On Friday, the jury unanimously found Kwong Kau and Anthony Kwong guilty of Choi's murder. Alex Kwong, Choi's ex-husband, was also found guilty, although one jury member had disagreed with the conviction."
+      },
+      {
+        "fact": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+        "source_index": 67,
+        "excerpt": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+      },
+      {
+        "fact": "The men earlier pleaded not guilty to the murder charges, but entered a guilty plea to charges of preventing the lawful burial of a body.",
+        "source_index": 44,
+        "excerpt": "The men earlier pleaded not guilty to the murder charges, but entered a guilty plea to charges of preventing the lawful burial of a body."
+      },
+      {
+        "fact": "The eight-member jury found the three men had planned the killing and mutilation of Abby Choi in February 2023.",
+        "source_index": 22,
+        "excerpt": "Gli otto membri della giuria hanno raggiunto un verdetto unanime, stabilendo che i tre imputati avevano pianificato l'uccisione della donna e la successiva mutilazione del corpo nel febbraio 2023."
+      }
+    ],
+    "source_urls": [
+      "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "https://www.ansa.it/sito/notizie/topnews/2026/12/04/ergastolo-a-ex-marito-ex-suocero-ed-ex-cognato-della-modella-di-hong-kong-assassinata_40ea3e47-42ac-476a-84c2-4f087278b9b5.html"
+    ]
+  },
+  {
+    "story": "EU interior ministers agree to drastically reduce Russian visas amid hybrid attacks and worsening relations",
+    "narration": "EU interior ministers have agreed to impose stricter rules on Russian citizens seeking to travel within the bloc. The Council of the European Union suspended the visa facilitation agreement for Russian nationals on December 3, 2026. The new measures aim to drastically reduce the number of visas granted to Russians by making the application process more difficult, longer, and more expensive. Applications using identity documents from Russian-occupied regions, such as eastern Ukraine or separatist areas in Georgia, will be automatically rejected. This decision follows a series of hybrid attacks on European soil, including a drone attack on Leipzig airport, assassination attempts in Denmark and Poland, and sabotage attempts in Estonia. While the EU interior ministers agreed to cut Russian visas to a minimum, visa policy remains under national control, and no specific targets for reductions were set, leaving implementation to individual member states.",
+    "claims": [
+      {
+        "fact": "On Thursday, EU interior ministers agreed to finally crack down on the Schengen visas that let Russian citizens travel freely across the bloc.",
+        "source_index": 17,
+        "excerpt": "On Thursday, EU interior ministers agreed to finally crack down on the Schengen visas that let Russian citizens travel freely across the bloc, after an escalation of hybrid attacks on European soil in recent months."
+      },
+      {
+        "fact": "The ministers of the Interior of the 27 EU countries agreed on Thursday to impose new strict rules on Russians wishing to visit the EU.",
+        "source_index": 32,
+        "excerpt": "Les ministres de l'Intérieur des 27 se sont mis d'accord jeudi pour imposer de nouvelles règles strictes aux Russes souhaitant visiter l'UE."
+      },
+      {
+        "fact": "The Council of the European Union suspended the agreement facilitating visa issuance for Russian nationals on December 3, 2026.",
+        "source_index": 32,
+        "excerpt": "La décision jeudi 3 décembre du Conseil européen de suspendre l'accord visant à faciliter l'obtention de visas pour les ressortissants russes confirme la méfiance de Bruxelles à l'égard des intentions du Kremlin."
+      },
+      {
+        "fact": "The objective of the new rules is to drastically reduce the number of visas granted to Russian citizens.",
+        "source_index": 32,
+        "excerpt": "Avec un objectif: réduire drastiquement le nombre de visas accordés."
+      },
+      {
+        "fact": "Russian citizens must now undergo a more difficult, longer, and more expensive visa application procedure to enter the EU.",
+        "source_index": 32,
+        "excerpt": "Concrètement, tous les citoyens russes ne bénéficient plus désormais d'un accès privilégié à l'Union européenne : ils doivent se soumettre à une procédure de demande de visa plus dure, plus longue et plus coûteuse."
+      },
+      {
+        "fact": "If identity documents come from Russian-occupied regions like eastern Ukraine or separatist zones in Georgia, visa applications will be automatically rejected.",
+        "source_index": 32,
+        "excerpt": "Et si les pièces d'identité présentées proviennent de régions occupées par la Russie, comme l'est de l'Ukraine ou les zones séparatistes de Géorgie, la demande sera automatiquement rejetée."
+      },
+      {
+        "fact": "The EU interior ministers agreed to cut Russian visas 'to the minimum' after a string of hybrid attacks on European soil.",
+        "source_index": 17,
+        "excerpt": "EU interior ministers agreed to cut Russian visas “to the minimum” after a string of hybrid attacks on European soil."
+      },
+      {
+        "fact": "The decision follows hybrid attacks including a drone attack on Leipzig airport, assassination attempts in Denmark and Poland, and sabotage attempts in Estonia.",
+        "source_index": 32,
+        "excerpt": "des actes de sabotages qui se multiplient sur le territoire européen, comme la découverte du drone chargé d'explosifs cet été aux abords de l'aéroport de Leipzig, les tentatives récentes d'assassinat ciblés au Danemark ou en Pologne ou encore, plus récemment, au mois d'octobre, au Montenegro"
+      },
+      {
+        "fact": "The EU visa policy remains a national competence, and no specific targets for visa cuts were agreed, leaving implementation to member states.",
+        "source_index": 17,
+        "excerpt": "Ministers did not even agree on specific targets for the non-binding commitment to cut visa numbers, leaving implementation entirely to member states."
+      }
+    ],
+    "source_urls": [
+      "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/le-conseil-europeen-suspend-l-accord-visant-a-faciliter-l-obtention-de-visas-pour-les-ressortissants-russes_8290991.html#xtor=RSS-3-[lestitres]",
+      "https://www.euronews.com/2026/12/04/eu-vows-to-cut-russian-visas-to-the-minimum-what-does-that-actually-mean"
+    ]
+  },
+  {
+    "story": "India's central bank raises interest rates by 50 basis points amid rising inflation risks",
+    "narration": "India's central bank has raised benchmark interest rates by 50 basis points as part of efforts to tackle rising inflation. The Reserve Bank of India governor, Sanjay Malhotra, attributed the inflation increase primarily to higher food and fuel prices. Retail inflation in India reached 6.09% in October 2026, marking a rise for the twelfth consecutive month. The RBI forecasts that inflation will remain above or close to 6% over the next three quarters. For the financial year ending March 2027, the central bank expects retail inflation to average 5.3%, rising to 6.3% in the third quarter before moderating slightly to 6.1% in the fourth quarter. Core inflation is projected at 4.3% for the same period. Governor Malhotra also stated that the Indian economy is expected to grow by 7.5% in the quarter ending December and 7.1% in the quarter ending March 2027.",
+    "claims": [
+      {
+        "fact": "India's central bank raised benchmark interest rates by 50 basis points on December 4, 2026.",
+        "source_index": 15,
+        "excerpt": "The Reserve Bank of India on Friday raised benchmark interest rates by a higher-than-expected 50 basis points, as it seeks to curb inflation that breached the central bank's 6% threshold last month."
+      },
+      {
+        "fact": "The RBI governor Sanjay Malhotra attributed the inflation rise primarily to higher food and fuel prices.",
+        "source_index": 15,
+        "excerpt": "\"Inflationary pressures are becoming more entrenched and broad-based,\" Sanjay Malhotra, RBI governor, said in his address on Friday, adding that the rise was primarily owed to higher food and fuel prices."
+      },
+      {
+        "fact": "India's retail inflation in October 2026 reached 6.09%, rising for 12 straight months.",
+        "source_index": 15,
+        "excerpt": "India's retail inflation in October reached 6.09%, rising for 12 straight months, and several economists expect it to remain elevated at this level till mid-2027."
+      },
+      {
+        "fact": "The RBI forecasts inflation to remain above or close to 6% over the next three quarters.",
+        "source_index": 15,
+        "excerpt": "The central bank on Friday revised its headline inflation estimates, forecasting it to \"remain above or close to 6% over the next three quarters.\""
+      },
+      {
+        "fact": "The RBI expects retail inflation for the financial year ending March 2027 to be 5.3% this year, rising to 6.3% in Q3 and moderating to 6.1% in Q4.",
+        "source_index": 15,
+        "excerpt": "RBI expects retail inflation for this year at 5.3%, rising to 6.3% in the third quarter but moderating to 6.1% in the fourth quarter."
+      },
+      {
+        "fact": "The RBI projects core inflation at 4.3% for the financial year ending March 2027.",
+        "source_index": 15,
+        "excerpt": "Core inflation is projected at 4.3% for the financial year ending March 2027."
+      },
+      {
+        "fact": "The RBI governor said the economy is expected to grow 7.5% in the quarter ending December and 7.1% in the quarter ending March 2027.",
+        "source_index": 15,
+        "excerpt": "The RBI has forecast the economy to expand at 7.5% in the quarter ending December and 7.1 in the quarter ending March."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+    ]
+  },
+  {
+    "story": "Indonesia discovers over $200 billion in rare earth reserves, expanding mineral ambitions",
+    "narration": "Indonesia has announced the discovery of new rare earth reserves valued at over $200 billion, according to President Prabowo Subianto at the New Asia Forum in Nusa Dua, Bali. The country also revealed copper and gold reserves worth $300 billion within a single mining concession. However, President Prabowo did not provide details on the location, tonnage, or grade of the rare earth deposits, nor did he explain how their value was calculated. At the end of 2025, Indonesia held 118,920 metric tons of contained rare earth metal resources, though no reserve tonnage was listed. Rare earth elements are crucial for industries such as electric vehicles, wind turbines, and defence equipment. Indonesia aims to expand domestic mineral processing to increase value from its natural resources.",
+    "claims": [
+      {
+        "fact": "Indonesia has discovered new rare earth reserves worth more than $200 billion over the past month.",
+        "source_index": 23,
+        "excerpt": "Indonesia has discovered new rare earth reserves worth more than $200 billion over the past month, President Prabowo Subianto said Thursday."
+      },
+      {
+        "fact": "President Prabowo Subianto announced the discovery at the New Asia Forum in Nusa Dua, Bali.",
+        "source_index": 23,
+        "excerpt": "\"In the past month alone, we have just discovered new rare earth reserves with a proven reserve worth more than 200 billion U.S. dollars,\" Prabowo said at the New Asia Forum in Nusa Dua, Bali."
+      },
+      {
+        "fact": "Indonesia also discovered copper and gold reserves worth $300 billion in a single mining concession.",
+        "source_index": 23,
+        "excerpt": "Indonesia has also discovered copper and gold reserves worth $300 billion in a single mining concession, he said."
+      },
+      {
+        "fact": "Prabowo did not disclose the location, tonnage or grade of the newly discovered rare earth deposits, or explain how their value was calculated.",
+        "source_index": 23,
+        "excerpt": "Prabowo did not disclose the location, tonnage or grade of the newly discovered rare earth deposits, or explain how their value was calculated."
+      },
+      {
+        "fact": "Indonesia had 118,920 metric tons of contained rare earth metal resources at the end of 2025, with no corresponding reserve tonnage listed.",
+        "source_index": 23,
+        "excerpt": "Indonesia had 118,920 metric tons of contained rare earth metal resources at the end of 2025, with no corresponding reserve tonnage listed, according to an inventory published by the country's Geological Agency."
+      },
+      {
+        "fact": "Rare earths are essential to industries including electric vehicles, wind turbines and defense equipment.",
+        "source_index": 23,
+        "excerpt": "Rare earths are essential to industries, including electric vehicles, wind turbines and defense equipment."
+      },
+      {
+        "fact": "Indonesia is pushing to expand domestic mineral processing and capture more value from its natural resources.",
+        "source_index": 23,
+        "excerpt": "The announcement comes as Southeast Asia's largest economy pushes to expand domestic mineral processing and capture more value from its natural resources."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
+    ]
+  },
+  {
+    "story": "Germany proposes plan to secure long-term EU support for Ukraine and change voting rules to bypass vetoes",
+    "narration": "Germany has proposed a plan to secure long-term support for Ukraine within the next EU budget, aiming to extend aid beyond 2027 and ensure billions continue to flow despite political changes. Central to the plan is increasing the EU budget's headroom, the gap between spending limits and member contributions, and altering voting rules from unanimity to a qualified majority to avoid vetoes, particularly under a potential Le Pen presidency in France. However, these changes require unanimous approval from all 27 EU member states. At a recent ambassadors' meeting, Italy expressed concerns about funding Ukraine without clear limits and opposed removing the unanimity rule, with Slovakia, Hungary, the Czech Republic, and Bulgaria supporting Italy's stance. German Chancellor Friedrich Merz has stated he will not approve the seven-year budget without resolving Ukraine's funding.",
+    "claims": [
+      {
+        "fact": "Germany has pitched a plan to ensure reliable, long-term support for Ukraine under the next EU budget.",
+        "source_index": 33,
+        "excerpt": "Germany has pitched a plan to ensure reliable, long-term support for Ukraine under the next EU budget."
+      },
+      {
+        "fact": "The plan also seeks to change voting rules to skirt vetoes under a possible Le Pen presidency in France.",
+        "source_index": 33,
+        "excerpt": "The plan also seeks to change voting rules to skirt vetoes under a possible Le Pen presidency in France."
+      },
+      {
+        "fact": "As part of the negotiations on the next EU budget, Berlin has floated a bold plan to vastly expand assistance to Ukraine beyond 2027 and ensure billions in aid can continue to flow regardless of political changes across the bloc.",
+        "source_index": 33,
+        "excerpt": "As part of the negotiations on the next EU budget, Berlin has floated a bold plan to vastly expand assistance to Ukraine beyond 2027 and ensure billions in aid can continue to flow regardless of political changes across the bloc."
+      },
+      {
+        "fact": "The German plan centres on the EU budget's headroom, the buffer between how much the bloc is allowed to spend and how much it can legally ask its member states to contribute.",
+        "source_index": 33,
+        "excerpt": "The German plan, according to multiple diplomats with knowledge of the discussions, centres on the EU budget's headroom, the buffer between how much the bloc is allowed to spend and how much it can legally ask its member states to contribute."
+      },
+      {
+        "fact": "Germany has proposed changing voting rules from unanimity to a qualified majority to prevent vetoes and facilitate the release of future funds to Kyiv.",
+        "source_index": 33,
+        "excerpt": "Moreover, Germany has proposed changing voting rules from unanimity, as currently necessary to mobilise the headroom, to a qualified majority to prevent vetoes and facilitate the release of future funds to Kyiv."
+      },
+      {
+        "fact": "The two pillars of the German plan – the headroom and the voting rules – would require unanimous backing from all 27 member states.",
+        "source_index": 33,
+        "excerpt": "But there is a catch: the two pillars of the German plan – the headroom and the voting rules – would require unanimous backing from all 27 member states."
+      },
+      {
+        "fact": "During an ambassadors' meeting on Wednesday, Italy raised concerns about funding Ukraine without defined time or size limits and removing the unanimity threshold; Slovakia, Hungary, the Czech Republic and Bulgaria sided with Italy.",
+        "source_index": 33,
+        "excerpt": "During an ambassadors' meeting on Wednesday, Italy raised concerns about the prospect of funding Ukraine without defined time or size limits and removing the unanimity threshold from internal rules. Slovakia, Hungary, the Czech Republic and Bulgaria sided with Italy, according to a readout seen by Euronews."
+      },
+      {
+        "fact": "German Chancellor Friedrich Merz said he would not bless the seven-year budget unless a solution to Ukraine is given at the same time.",
+        "source_index": 33,
+        "excerpt": "German Chancellor Friedrich Merz has said, in no uncertain terms, that he would not bless the seven-year budget unless a solution to Ukraine is given at the same time."
+      }
+    ],
+    "source_urls": [
+      "https://www.euronews.com/2026/12/04/germany-has-a-bold-plan-to-lock-in-eu-support-for-ukraine-but-will-it-work"
+    ]
+  },
+  {
+    "story": "Moody's downgrades Nike credit rating citing prolonged turnaround and weak cash flow in Greater China",
+    "narration": "Moody's has downgraded Nike's credit rating and maintained a negative outlook, signalling concerns over the company's financial recovery. The agency lowered Nike's senior unsecured notes rating from A2 to A3, its medium-term note program ratings, and its commercial paper rating from Prime-1 to Prime-2. Moody's projects revenue and earnings declines for fiscal years 2027 and 2028, attributing this to Nike reducing supply in major Sportswear franchises and adjusting digital distribution in Greater China amid rising costs and markdowns. Free cash flow after dividends is expected to remain negative, between $800 million and $1.2 billion annually from 2027 to 2029, as Nike focuses on maintaining dividend payouts. Despite this, Moody's noted Nike's strong liquidity, with $8.5 billion in cash and short-term investments and $3 billion in credit capacity. The ratings remain investment-grade, but the negative outlook suggests a possible further downgrade within 12 to 18 months.",
+    "claims": [
+      {
+        "fact": "Moody's downgraded Nike on Thursday and maintained a negative outlook, warning that the athletic apparel giant's turnaround will take longer than previously expected and weigh on cash flow.",
+        "source_index": 55,
+        "excerpt": "Moody's downgraded Nike on Thursday and maintained a negative outlook, warning that the athletic apparel giant's turnaround will take longer than previously expected and weigh on cash flow."
+      },
+      {
+        "fact": "The agency lowered Nike's senior unsecured notes rating by one notch to A3 from A2, its senior unsecured shelf and medium-term note program ratings to (P)A3 from (P)A2, and its commercial paper rating to Prime-2 from Prime-1.",
+        "source_index": 55,
+        "excerpt": "The agency lowered Nike's senior unsecured notes rating by one notch to A3 from A2, its senior unsecured shelf and medium-term note program ratings to (P)A3 from (P)A2, and its commercial paper rating to Prime-2 from Prime-1."
+      },
+      {
+        "fact": "Moody's said it projects revenue and earnings declines for fiscal 2027 and 2028, as NIKE reduces the supply of large Sportswear franchises and resets digital distribution in Greater China, amid elevated markdowns and rising input costs.",
+        "source_index": 55,
+        "excerpt": "\"We project revenue and earnings declines for fiscal 2027 and 2028, as NIKE reduces the supply of large Sportswear franchises and resets digital distribution in Greater China, amid elevated markdowns and rising input costs,\" Moody's said in a statement."
+      },
+      {
+        "fact": "Free cash flow after dividends is projected to remain negative at roughly $800 million to $1.2 billion a year from fiscal 2027 through 2029 as Nike prioritizes maintaining its dividend payout.",
+        "source_index": 55,
+        "excerpt": "Free cash flow after dividends is projected to remain negative at roughly $800 million to $1.2 billion a year from fiscal 2027 through 2029 as Nike prioritizes maintaining its dividend payout."
+      },
+      {
+        "fact": "Revenue in Greater China continues to fall as Nike exits unprofitable digital channels.",
+        "source_index": 55,
+        "excerpt": "However, the broader sportswear market remains oversupplied with weak consumer demand, while revenue in Greater China continues to fall as Nike exits unprofitable digital channels."
+      },
+      {
+        "fact": "Despite the downgrade, Moody's highlighted Nike's \"strong liquidity,\" backed by $8.5 billion in cash and short-term investments and $3 billion in revolving credit capacity.",
+        "source_index": 55,
+        "excerpt": "Despite the downgrade, Moody's highlighted Nike's \"strong liquidity,\" backed by $8.5 billion in cash and short-term investments and $3 billion in revolving credit capacity."
+      },
+      {
+        "fact": "The ratings remain investment-grade, but the negative outlook signals the risk of another downgrade over the next 12 to 18 months.",
+        "source_index": 55,
+        "excerpt": "The ratings remain investment-grade, but the negative outlook signals the risk of another downgrade over the next 12 to 18 months."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
+    ]
+  },
+  {
+    "story": "Australia experiences severe heatwave with temperatures exceeding 40C, raising bushfire season concerns",
+    "narration": "Temperatures in Sydney are expected to reach 39 degrees Celsius on Friday, with some western suburbs likely to surpass 40 degrees. Earlier, Sydney Airport recorded 41.7 degrees Celsius, Richmond in the north-west also hit 41.7, and Parramatta reached 41.1. Parts of Sydney have seen temperatures climb higher than 41 degrees, while Birdsville recorded 44 degrees as nearly all mainland states endure a heatwave. Total fire bans are in place across Greater Sydney, Central Coast, and Blue Mountains due to elevated fire danger. More than a dozen grass and bush fires were burning across New South Wales on Friday afternoon, according to the Rural Fire Service. Forecasters have issued a heatwave warning for all mainland states except Victoria, with conditions expected to ease over the weekend. Australia is preparing for a severe El Nino this summer, potentially one of the strongest in 70 years.",
+    "claims": [
+      {
+        "fact": "Temperatures in Sydney are expected to reach 39 degrees Celsius (102 degrees Fahrenheit) on Friday, with some western suburbs likely to surpass 40 degrees.",
+        "source_index": 51,
+        "excerpt": "Temperatures in Sydney are expected to reach 39 degrees Celsius (102 degrees Fahrenheit) on Friday, with some western suburbs likely to surpass 40 degrees, Australia’s weather bureau said."
+      },
+      {
+        "fact": "The temperature has climbed higher than 41C in parts of Sydney and 44C in Birdsville as nearly all mainland states swelter through a heatwave.",
+        "source_index": 36,
+        "excerpt": "The temperature has climbed higher than 41C in parts of Sydney and 44C in Birdsville as nearly all mainland states swelter through a heatwave, with some places breaking their December heat record."
+      },
+      {
+        "fact": "Sydney airport hit 41.7C just around 1pm on Friday, Richmond in the city’s north-west reached 41.7C, and Parramatta hit 41.1C.",
+        "source_index": 36,
+        "excerpt": "Sydney airport hit 41.7C just around 1pm on Friday, Richmond in the city’s north-west reached 41.7C, and Parramatta hit 41.1C."
+      },
+      {
+        "fact": "Total fire bans have been put in place across the Greater Sydney, Central Coast and Blue Mountains areas of New South Wales amid elevated fire danger.",
+        "source_index": 51,
+        "excerpt": "Total fire bans have been put in place across the Greater Sydney, Central Coast and Blue Mountains areas of New South Wales amid elevated fire danger, authorities said."
+      },
+      {
+        "fact": "More than a dozen grass and bush fires were burning across NSW on Friday afternoon, according to the Rural fire service.",
+        "source_index": 36,
+        "excerpt": "More than a dozen grass and bush fires were burning across NSW on Friday afternoon, according to the Rural fire service."
+      },
+      {
+        "fact": "Forecasters issued a heatwave warning for all mainland states on Friday – excluding Victoria – with conditions to ease across the weekend.",
+        "source_index": 36,
+        "excerpt": "Forecasters issued a heatwave warning for all mainland states on Friday – excluding Victoria – with conditions to ease across the weekend."
+      },
+      {
+        "fact": "Australia is bracing for a severe El Nino weather pattern this summer, with warnings that it could be one of the strongest in 70 years.",
+        "source_index": 51,
+        "excerpt": "Australia is bracing for a severe El Nino weather pattern this summer, with warnings that it could be one of the strongest in 70 years."
+      }
+    ],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+      "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger"
+    ]
+  },
+  {
+    "story": "US lawmakers prepare to vote on bill to ban Chinese automakers from American market amid rising tensions",
+    "narration": "U.S. lawmakers are nearing a decision to exclude Chinese automakers from the American market. The House of Representatives is set to vote next week on a bill that would bar Chinese vehicles and automotive technology from the United States, the world's second-largest auto market. A bipartisan, bicameral agreement aims to prevent Chinese vehicles and connected-vehicle technologies from entering American roads. If passed, the legislation would prohibit the import, manufacture, and sale of vehicles linked to China, including those with Chinese-developed technology. Currently, Chinese automakers face tariffs exceeding 100% and are effectively barred from selling or building passenger cars in the U.S. under directives from former President Joe Biden. The bill would also ban vehicles from automakers with significant Chinese, North Korean, Iranian, or Russian ownership. The Alliance for Automotive Innovation has urged Congress to enact a permanent ban before adjournment in January.",
+    "claims": [
+      {
+        "fact": "U.S. lawmakers are closing in on a decision to shut Chinese automakers out of the American market.",
+        "source_index": 47,
+        "excerpt": "U.S. lawmakers are closing in on a decision to shut Chinese automakers out of the American market, opening another front against Beijing that could see tensions escalate between the world's top two economies."
+      },
+      {
+        "fact": "The House of Representatives is scheduled to vote next week on a bill that seeks to bar Chinese vehicles from the world's second-largest auto market.",
+        "source_index": 47,
+        "excerpt": "The House of Representatives is scheduled to vote next week on a bill that seeks to bar Chinese vehicles from the world's second-largest auto market."
+      },
+      {
+        "fact": "A bipartisan, bicameral agreement was announced to block Chinese vehicles and automotive technology from flooding the U.S. market.",
+        "source_index": 47,
+        "excerpt": "A group of lawmakers, led by U.S. Reps. Debbie Dingell, D-Mich., and John Moolenaar, R-Mich., who chairs the House Select Committee on the Chinese Communist Party, and U.S. Sens. Bernie Moreno, R-Ohio, and Elissa Slotkin, D-Mich., announced a bipartisan, bicameral agreement Wednesday to block Chinese vehicles and automotive technology from \"flooding\" the U.S. market."
+      },
+      {
+        "fact": "If passed, the bill would prohibit the import, manufacture and sale of vehicles linked to China, and bar Chinese-developed connected-vehicle technologies on American roads.",
+        "source_index": 47,
+        "excerpt": "If passed, the bill would prohibit the import, manufacture and sale of vehicles linked to China, and bar Chinese-developed connected-vehicle technologies, such as software and data systems, on American roads, according to the statement."
+      },
+      {
+        "fact": "Chinese automakers face tariffs of more than 100% and are effectively barred from selling or building passenger cars in the U.S. under directives issued by former President Joe Biden.",
+        "source_index": 47,
+        "excerpt": "Directives issued under former President Joe Biden have effectively barred most Chinese automakers from selling or building passenger cars in the U.S. Chinese EVs also face tariffs of more than 100%."
+      },
+      {
+        "fact": "Automakers with entities from China, North Korea, Iran, or Russia holding a 15% stake would be barred from selling vehicles in the U.S., no matter where the cars are built.",
+        "source_index": 47,
+        "excerpt": "Automakers in which entities from those countries hold a 15% stake would be barred from selling vehicles in the U.S., no matter where the cars are built, Dunne said."
+      },
+      {
+        "fact": "Writing the rules into law means they can't be easily modified or overturned.",
+        "source_index": 47,
+        "excerpt": "The rules under the Biden administration were set by the Commerce Department, which left room for further administrations to soften them, said Sam Fiorani, vice president of global vehicle forecasting at AutoForecast Solutions. Writing it into law means they can't be \"easily modified or overturned,\" according to Fiorani."
+      },
+      {
+        "fact": "The Alliance for Automotive Innovation urged congressional leaders in September to permanently ban Chinese cars before Congress adjourns in January.",
+        "source_index": 47,
+        "excerpt": "The Alliance for Automotive Innovation, which represents automakers that produce most vehicles sold in the U.S., urged congressional leaders in September to permanently ban Chinese cars before Congress adjourns in January."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html"
+    ]
+  },
+  {
+    "story": "Bitcoin hits two-year low due to fears over AI-enabled encryption vulnerabilities",
+    "narration": "Bitcoin has fallen to a two-year low, dropping over 10% in the last 24 hours amid concerns about artificial intelligence's impact on online security. The cryptocurrency was priced at $51,575 (£39,842) at 0545 GMT, according to Binance. Eight major tech firms, including OpenAI, Anthropic, Microsoft and Google, have urged organisations to update their encryption systems urgently. The US National Security Agency warned that recent discoveries by AI companies could pose a significant threat to encryption protecting sensitive data, though it said there was no immediate widespread risk. Shares in cybersecurity firms and AI lab Anthropic rose following the news.",
+    "claims": [
+      {
+        "fact": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+        "source_index": 20,
+        "excerpt": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems."
+      },
+      {
+        "fact": "The world's biggest cryptocurrency fell by more than 10% over the last 24 hours after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+        "source_index": 20,
+        "excerpt": "The world's biggest cryptocurrency fell by more than 10% over the last 24 hours after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\"."
+      },
+      {
+        "fact": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
+        "source_index": 20,
+        "excerpt": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private."
+      },
+      {
+        "fact": "Bitcoin was priced at $51,575 (£39,842) at 0545 GMT, according to the crypto trading platform Binance.",
+        "source_index": 20,
+        "excerpt": "Bitcoin was priced at $51,575 (£39,842) at 0545 GMT, according to the crypto trading platform Binance."
+      },
+      {
+        "fact": "The US National Security Agency (NSA) warned that recent but undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information.",
+        "source_index": 20,
+        "excerpt": "The call by tech firms for updated encryption systems came after the US National Security Agency (NSA) warned that recent but undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information."
+      },
+      {
+        "fact": "The NSA said the findings did not pose an \"immediate and widespread threat\".",
+        "source_index": 20,
+        "excerpt": "The NSA said the findings did not pose an \"immediate and widespread threat\"."
+      },
+      {
+        "fact": "Shares in several cybersecurity firms and AI lab Anthropic, which made its stock market debut last month, surged after the announcement.",
+        "source_index": 20,
+        "excerpt": "Shares in several cybersecurity firms and AI lab Anthropic, which made its stock market debut last month, surged after the announcement."
+      }
+    ],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+    ]
+  },
+  {
+    "story": "France's Senate again reduces budget for medical aid to undocumented foreigners, government opposes",
+    "narration": "The French Senate has cut the budget for state medical aid to undocumented foreigners by 400 million euros. Senators approved various amendments by 196 votes to 130, including one proposed by Bruno Retailleau, president of the Republicans party. This measure, supported by Retailleau but opposed by the government, also gained backing from the National Rally group. Currently, the aid budget stands at 1.2 billion euros but is expected to exceed 1.5 billion by 2027, according to Social Security. Health Minister Stéphanie Rist opposed the cuts, citing administrative burdens, while the left criticised the move as economically absurd and harmful to healthcare rights.",
+    "claims": [
+      {
+        "fact": "Le Sénat a réduit, jeudi 3 décembre, de 400 millions d'euros les crédits alloués dans le budget à l'aide médicale d'Etat (AME) pour les étrangers sans papiers.",
+        "source_index": 0,
+        "excerpt": "Le Sénat a réduit, jeudi 3 décembre, de 400 millions d'euros les crédits alloués dans le budget à l'aide médicale d'Etat (AME) pour les étrangers sans papiers."
+      },
+      {
+        "fact": "Les sénateurs ont adopté par 196 voix contre 130 divers amendements en ce sens, notamment l'un d'eux signé par le président des Républicains, Bruno Retailleau.",
+        "source_index": 0,
+        "excerpt": "Les sénateurs ont adopté par 196 voix contre 130 divers amendements en ce sens, notamment l'un d'eux signé par le président des Républicains, Bruno Retailleau"
+      },
+      {
+        "fact": "Cette mesure était portée notamment par le candidat LR et sénateur Bruno Retailleau mais refusée par le gouvernement.",
+        "source_index": 0,
+        "excerpt": "Cette mesure était portée notamment par le candidat LR et sénateur Bruno Retailleau mais refusée par le gouvernement."
+      },
+      {
+        "fact": "Le groupe du Rassemblement national s'est finalement rallié à la proposition du candidat LR à la présidentielle.",
+        "source_index": 0,
+        "excerpt": "Le groupe du Rassemblement national, qui voulait initialement aller plus loin dans la réduction de ce budget, s'est finalement rallié à la proposition du candidat LR à la présidentielle"
+      },
+      {
+        "fact": "Les crédits de l'AME sont fixés à 1,2 milliard d'euros mais devraient dépasser 1,5 milliard en 2027 selon la Sécurité sociale.",
+        "source_index": 0,
+        "excerpt": "fixés à 1,2 milliard d'euros, ses crédits devraient en réalité dépasser 1,5 milliard en 2027 selon la Sécurité sociale."
+      },
+      {
+        "fact": "La ministre de la Santé Stéphanie Rist s'est opposée à ces propositions, craignant une surcharge administrative pour l'Assurance maladie.",
+        "source_index": 0,
+        "excerpt": "La ministre de la Santé Stéphanie Rist s'est opposée à ces propositions : \"Tout ce qui ne sera pas soigné avant l'urgence coûtera plus cher\", a-t-elle notamment insisté, craignant par ailleurs une \"surcharge administrative\" pour l'Assurance maladie"
+      },
+      {
+        "fact": "La gauche s'est vivement opposée à la réduction de ces crédits, qualifiant la proposition d'\"absurdité économique\" et de \"posture pour réduire le droit à la santé des étrangers\".",
+        "source_index": 0,
+        "excerpt": "La gauche s'est vivement opposée à la réduction de ces crédits : le sénateur Place publique Bernard Jomier a fustigé une \"posture pour réduire le droit à la santé des étrangers\" quand le socialiste Thierry Cozic a qualifié la proposition \"d'absurdité économique\""
+      }
+    ],
+    "source_urls": [
+      "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html#xtor=RSS-3-[lestitres]"
+    ]
+  },
+  {
+    "story": "Piracy ring leader sentenced to 10 years for stealing nearly $13 million in cryptocurrency from streaming ads",
+    "narration": "Nguyen Dinh Minh Khoa, leader of a Vietnamese streaming piracy network, has been sentenced to 10 years in prison by the Hanoi People's Court. Khoa received two years for copyright infringement and eight years for money laundering. Prosecutors revealed the operation ran from mid-2019 and involved copying about 33,500 titles and offering them free to watch. The network earned nearly $13 million in cryptocurrency, specifically 12.85 million USDT from Propeller Ads. Authorities said Khoa used the proceeds to buy and trade luxury vehicles, including a Porsche Panamera, Land Rover Autobiography, and Mercedes G63, to conceal the money's origin.",
+    "claims": [
+      {
+        "fact": "The leader of a Vietnamese streaming piracy network was sentenced to 10 years in prison.",
+        "source_index": 7,
+        "excerpt": "A Vietnamese court has sentenced the leader of a streaming piracy network to 10 years in prison after prosecutors said the operation took in nearly $13 million in cryptocurrency by running ads alongside pirated movies, television shows and anime."
+      },
+      {
+        "fact": "The operation took in nearly $13 million in cryptocurrency by running ads alongside pirated content.",
+        "source_index": 7,
+        "excerpt": "the operation took in nearly $13 million in cryptocurrency by running ads alongside pirated movies, television shows and anime."
+      },
+      {
+        "fact": "From mid-2019 through March 2026, the operators copied about 33,500 titles and made them available to watch for free.",
+        "source_index": 7,
+        "excerpt": "From mid-2019 through March 2026, the operators copied about 33,500 titles and made them available to watch for free, according to prosecutors."
+      },
+      {
+        "fact": "The network received 12.85 million USDT, the dollar-pegged stablecoin commonly known as Tether, from online advertising platform Propeller Ads.",
+        "source_index": 7,
+        "excerpt": "The network received 12.85 million USDT, the dollar-pegged stablecoin commonly known as Tether, from online advertising platform Propeller Ads, said prosecutors."
+      },
+      {
+        "fact": "The Hanoi People's Court sentenced Nguyen Dinh Minh Khoa to two years for copyright infringement and eight years for money laundering.",
+        "source_index": 7,
+        "excerpt": "The Hanoi People's Court on Wednesday sentenced Nguyen Dinh Minh Khoa to two years for copyright infringement and eight years for money laundering, according to Kiem Sat Online, an official publication of Vietnam's prosecution service."
+      },
+      {
+        "fact": "Prosecutors said the operators used proceeds from the network to buy property and cars to conceal where the money came from.",
+        "source_index": 7,
+        "excerpt": "Prosecutors said the operators used proceeds from the network to buy property and cars to conceal where the money came from."
+      },
+      {
+        "fact": "Khoa bought and traded luxury vehicles including a Porsche Panamera, Land Rover Autobiography and a Mercedes G63.",
+        "source_index": 7,
+        "excerpt": "Khoa bought and traded luxury vehicles including a Porsche Panamera, Land Rover Autobiography and a Mercedes G63, according to Vietnamese newspaper Tuoi Tre."
+      }
+    ],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
+    ]
+  },
+  {
+    "story": "Australia's Woolworths and Coles supermarkets found guilty of misleading customers on pricing",
+    "narration": "Woolworths has been found to have misled customers by temporarily raising prices before promotions, creating fake discounts. Justice Michael O'Bryan ruled these savings were not genuine and that Woolworths broke the law. The court examined 12 sample products, including Tim Tam biscuits and Fab washing powder, revealing higher profits during promotions. Woolworths disguised price increases as discounts on 260 items, with Justice O'Bryan stating prices had not been raised for a reasonable period before the discounts. Coles lost a similar case in May, and both companies face significant penalties yet to be determined. Assistant Competition Minister Andrew Leigh called the ruling a \"victory for Australian shoppers.\"",
+    "claims": [
+      {
+        "fact": "Woolworths misled customers with fake discounts by temporarily raising prices before promotions.",
+        "source_index": 59,
+        "excerpt": "Australian grocery giant Woolworths misled customers with fake discounts, a Federal Court judge has ruled. The country's consumer watchdog sued the firm over its \"Price Dropped\" promotions on hundreds of items, arguing they were not really discounts as the supermarket had temporarily raised prices before the offers."
+      },
+      {
+        "fact": "Justice Michael O'Bryan ruled the savings were not genuine and Woolworths broke the law.",
+        "source_index": 59,
+        "excerpt": "Justice Michael O'Bryan on Friday said the savings were not \"genuine\" and the company had broken the law."
+      },
+      {
+        "fact": "Coles lost a near identical case in May and both face significant penalties yet to be determined.",
+        "source_index": 59,
+        "excerpt": "The other half of Australia's supermarket duopoly, Coles, lost a near identical case in May. Both face significant penalties - which are yet to be determined - for the breaches."
+      },
+      {
+        "fact": "Woolworths disguised price increases as discounts on 260 items including Tim Tam biscuits and Fab washing powder.",
+        "source_index": 59,
+        "excerpt": "The Australian Consumer and Competition Commission argued Woolworths had disguised price increases as discounts on 260 items like Tim Tam biscuits and Fab washing powder."
+      },
+      {
+        "fact": "Justice O'Bryan said prices hadn't been raised for a reasonable period before the claimed discounts.",
+        "source_index": 59,
+        "excerpt": "But O'Bryan said the prices hadn't been raised for a \"reasonable period\" before the claimed discounts."
+      },
+      {
+        "fact": "Coles and Woolworths have been formally found to have misled customers with unlawful pricing tactics.",
+        "source_index": 28,
+        "excerpt": "After Friday’s federal court ruling against Woolworths’ “Prices Dropped” promotion and an earlier judgment over Coles’ “Down Down” campaign, both chains have now been formally found to have misled the very customers they are meant to serve."
+      },
+      {
+        "fact": "The court examined 12 sample products showing Woolworths earned materially higher profits when a product was on promotion.",
+        "source_index": 28,
+        "excerpt": "Friday’s judgment includes details of 12 sample products examined by the court – including everything from Tim Tams to Kleenex and Fab laundry powder – showing that for several items, Woolworths earned materially higher profits when a product was on promotion."
+      },
+      {
+        "fact": "Justice Michael O’Bryan said Woolworths’ discount on Tiny Teddies was not genuine and misleading.",
+        "source_index": 28,
+        "excerpt": "Justice Michael O’Bryan said in his judgment published on Friday that the discount “was not genuine, and was thereby misleading” because it had not been sold at the higher price for a reasonable period."
+      },
+      {
+        "fact": "Assistant Competition Minister Andrew Leigh called the ruling a \"victory for Australian shoppers\".",
+        "source_index": 59,
+        "excerpt": "Assistant Competition Minister Andrew Leigh said the ruling was a \"victory for Australian shoppers\". \"[It's] a clear message to Australian supermarkets to do better by your customers,\" he said."
+      }
+    ],
+    "source_urls": [
+      "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+      "https://www.theguardian.com/australia-news/2026/dec/04/coles-and-woolworths-illegally-misled-customers-on-prices-you-can-bet-your-tiny-teddy-theyre-still-playing-tricks"
+    ]
+  }
+]
